@@ -1,0 +1,13 @@
+name = "probiex-drops"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+# Optional: Enable persistent analytics by creating a free Cloudflare D1 database:
+#   npx wrangler d1 create probiex-drops-analytics
+#   npx wrangler d1 execute probiex-drops-analytics --file=./migrations/0001_init.sql
+# Then uncomment the block below and paste your database_id.
+#
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "probiex-drops-analytics"
+# database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

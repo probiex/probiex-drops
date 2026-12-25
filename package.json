@@ -1,0 +1,13 @@
+{
+  "name": "probiex-drops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight Cloudflare Pages developer resource drop platform for @probiex007 with optional Cloudflare Worker + D1 analytics.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "sync": "node scripts/sync-resources.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "deploy": "node scripts/sync-resources.mjs && npx --yes wrangler pages deploy public --project-name=probiex-drops --branch=main"
+  }
+}

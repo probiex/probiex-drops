@@ -1,0 +1,2 @@
+# Serve index.html for every /<slug> drop route while leaving real files and /api/* intact
+/* /index.html 200
